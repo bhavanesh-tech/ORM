@@ -1,5 +1,4 @@
 # Ex02 Django ORM Web Application
-## Date: 
 
 ## AIM
 To develop a Django Application to store and retrieve data from a Course Registration database Database platform using Object Relational Mapping(ORM).
